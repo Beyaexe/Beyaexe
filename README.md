@@ -61,7 +61,7 @@
     <img src="/assets/icon-firebasedb.png" alt="Firebase" width="38" />
     <img src="/assets/icon-typeorm.png" alt="TypeORM" width="42" />
     <img src="/assets/icon-redis.png" alt="Redis" width="42" />
-    <img src="/assets/icon-supabase.png" alt="Supabase" width="42" />
+    <img src="https://raw.githubusercontent.com/Beyaexe/Beyaexe/main/assets/icon-supabase.png" alt="Supabase" width="42" />
   </div>
 
   <h3>Automation & Artificial Intelligence</h3>
