@@ -8,11 +8,9 @@ permissions:
 
 jobs:
   generate-cards:
-
     runs-on: ubuntu-latest
 
     steps:
-
       - name: Checkout repository
         uses: actions/checkout@v4
 
@@ -27,15 +25,10 @@ jobs:
       - name: Generate Cozy Retro Dark assets
         run: python generate_cards.py
 
-      - name: Commit and push assets
+      - name: Commit and push cards
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
           git add assets/cards/
-          git add assets/headings/
-          git add assets/expertise/
-
           git diff --cached --quiet || git commit -m "Update Cozy Retro Dark profile assets"
-
           git push
