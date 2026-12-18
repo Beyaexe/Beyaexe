@@ -7,17 +7,13 @@ import textwrap
 
 
 # ==================================================
-# DIRECTORIES
+# DIRECTORY
 # ==================================================
 
 ASSETS = Path("assets")
-
 CARDS = ASSETS / "cards"
-HEADINGS = ASSETS / "headings"
-EXPERTISE = ASSETS / "expertise"
 
-for directory in [CARDS, HEADINGS, EXPERTISE]:
-    directory.mkdir(parents=True, exist_ok=True)
+CARDS.mkdir(parents=True, exist_ok=True)
 
 
 # ==================================================
@@ -38,9 +34,9 @@ PALETTE = {
     "warm_white": "#F1E8ED",
     "muted_rose": "#A994A2",
 
+    # Original technology cards
     "card_border": "#34313E",
     "card_gradient": "#202128",
-
     "legacy_pink": "#C94BA8",
     "legacy_purple": "#6942B5",
     "legacy_text": "#E6EDF3",
@@ -48,7 +44,7 @@ PALETTE = {
 
 
 # ==================================================
-# TECHNOLOGY CARD CONFIGURATION
+# TECHNOLOGY CONFIGURATION
 # ==================================================
 
 SIZE = 84
@@ -146,6 +142,22 @@ EXPERTISE_CONTENT = [
 
 
 # ==================================================
+# SAVE SVG
+# ==================================================
+
+def save_svg(filename, svg):
+
+    destination = CARDS / f"{filename}.svg"
+
+    destination.write_text(
+        svg.strip(),
+        encoding="utf-8"
+    )
+
+    print(f"[CREATED] {destination}")
+
+
+# ==================================================
 # IMAGE PREPARATION
 # ==================================================
 
@@ -154,14 +166,18 @@ def prepare_icon(path):
     with Image.open(path) as source:
         image = source.convert("RGBA")
 
+    # Remove transparent margins
     bounds = image.getchannel("A").getbbox()
 
     if bounds:
         image = image.crop(bounds)
 
-    # Improve GitHub logo contrast on dark backgrounds.
-    # Preserve its original silhouette and transparency.
-    if path.name == "icon-github.png":
+    # Improve GitHub logo contrast
+    # Only recolor icons with actual transparency
+    if (
+        path.name == "icon-github.png"
+        and image.getchannel("A").getextrema()[0] < 255
+    ):
 
         alpha = image.getchannel("A")
 
@@ -173,6 +189,7 @@ def prepare_icon(path):
 
         image.putalpha(alpha)
 
+    # Preserve original proportions
     image.thumbnail(
         (ICON_SIZE * 3, ICON_SIZE * 3),
         Image.Resampling.LANCZOS
@@ -254,12 +271,16 @@ def generate_card(filename, label, icon):
 
   </defs>
 
+  <!-- Carbon background -->
+
   <rect x="2" y="2"
         width="80" height="80"
         rx="9"
         fill="url(#carbon)"
         stroke="{PALETTE['card_border']}"
         stroke-width="1.2"/>
+
+  <!-- Subtle neon border -->
 
   <rect x="2" y="2"
         width="80" height="80"
@@ -269,10 +290,14 @@ def generate_card(filename, label, icon):
         stroke-opacity="0.28"
         stroke-width="1"/>
 
+  <!-- Technology icon -->
+
   <image x="23" y="12"
          width="38" height="38"
          preserveAspectRatio="xMidYMid meet"
          xlink:href="data:image/png;base64,{encoded_icon}"/>
+
+  <!-- Technology name -->
 
   <text x="42" y="68"
         fill="{PALETTE['legacy_text']}"
@@ -288,14 +313,7 @@ def generate_card(filename, label, icon):
 </svg>
 """
 
-    destination = CARDS / f"{filename}.svg"
-
-    destination.write_text(
-        svg.strip(),
-        encoding="utf-8"
-    )
-
-    print(f"[CARD] {destination}")
+    save_svg(filename, svg)
 
 
 # ==================================================
@@ -335,7 +353,9 @@ def generate_heading(filename, title):
 
     </linearGradient>
 
-    <linearGradient id="divider">
+    <linearGradient id="divider"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="0%">
 
       <stop offset="0%"
             stop-color="{PALETTE['neon_pink']}"
@@ -399,14 +419,7 @@ def generate_heading(filename, title):
 </svg>
 """
 
-    destination = HEADINGS / f"{filename}.svg"
-
-    destination.write_text(
-        svg.strip(),
-        encoding="utf-8"
-    )
-
-    print(f"[HEADING] {destination}")
+    save_svg(f"heading-{filename}", svg)
 
 
 # ==================================================
@@ -423,10 +436,14 @@ def generate_subheading(filename, title):
 
   <title>{escape(title)}</title>
 
+  <!-- Burgundy marker -->
+
   <circle cx="6"
           cy="16"
           r="2.5"
           fill="{PALETTE['burgundy']}"/>
+
+  <!-- Dusty rose title -->
 
   <text x="17"
         y="22"
@@ -438,14 +455,7 @@ def generate_subheading(filename, title):
 </svg>
 """
 
-    destination = HEADINGS / f"sub-{filename}.svg"
-
-    destination.write_text(
-        svg.strip(),
-        encoding="utf-8"
-    )
-
-    print(f"[SUBHEADING] {destination}")
+    save_svg(f"sub-{filename}", svg)
 
 
 # ==================================================
@@ -457,7 +467,8 @@ def generate_expertise(filename, title, description):
     lines = textwrap.wrap(
         description,
         width=46,
-        break_long_words=False
+        break_long_words=False,
+        break_on_hyphens=False
     )
 
     text_lines = ""
@@ -475,11 +486,13 @@ def generate_expertise(filename, title, description):
               fill="{PALETTE['warm_white']}">{escape(line)}</text>
         """
 
+    height = max(150, 63 + (len(lines) - 1) * 23 + 20)
+
     svg = f"""
 <svg xmlns="http://www.w3.org/2000/svg"
      width="460"
-     height="150"
-     viewBox="0 0 460 150">
+     height="{height}"
+     viewBox="0 0 460 {height}">
 
   <title>{escape(title)}</title>
   <desc>{escape(description)}</desc>
@@ -512,7 +525,9 @@ def generate_expertise(filename, title, description):
 
   </defs>
 
-  <!-- No background or enclosing borders -->
+  <!-- Floating content: no background or enclosing borders -->
+
+  <!-- Ambient glow -->
 
   <rect x="5"
         y="13"
@@ -523,12 +538,16 @@ def generate_expertise(filename, title, description):
         opacity="0.15"
         filter="url(#glow)"/>
 
+  <!-- Vertical gradient accent -->
+
   <rect x="5"
         y="13"
         width="3"
         height="105"
         rx="1.5"
         fill="url(#expertise-accent)"/>
+
+  <!-- Expertise title -->
 
   <text x="24"
         y="32"
@@ -537,19 +556,14 @@ def generate_expertise(filename, title, description):
         font-weight="600"
         fill="{PALETTE['dusty_rose']}">{escape(title)}</text>
 
+  <!-- Expertise description -->
+
   {text_lines}
 
 </svg>
 """
 
-    destination = EXPERTISE / f"{filename}.svg"
-
-    destination.write_text(
-        svg.strip(),
-        encoding="utf-8"
-    )
-
-    print(f"[EXPERTISE] {destination}")
+    save_svg(f"expertise-{filename}", svg)
 
 
 # ==================================================
