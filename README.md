@@ -22,9 +22,11 @@
 <!-- GET TO KNOW ME                             -->
 <!-- ========================================== -->
 
-<h2>
-  <img src="/assets/headings/get-to-know-me.svg" alt="Get to know me ~" width="100%"/>
-</h2>
+<p>
+  <img src="/assets/cards/heading-get-to-know-me.svg"
+       alt="Get to know me ~"
+       width="100%"/>
+</p>
 
 <p>
   Analista de Sistemas com experiência em engenharia de software, desenvolvimento back-end e análise de negócios. Atuo na compreensão de necessidades, definição de soluções técnicas e construção de sistemas, integrações e automações.
@@ -41,22 +43,24 @@
 <!-- CORE EXPERTISE                             -->
 <!-- ========================================== -->
 
-<h2>
-  <img src="/assets/headings/core-expertise.svg" alt="Core Expertise ~" width="100%"/>
-</h2>
+<p>
+  <img src="/assets/cards/heading-core-expertise.svg"
+       alt="Core Expertise ~"
+       width="100%"/>
+</p>
 
 <p align="left">
-  <img src="/assets/expertise/software-engineering.svg"
+  <img src="/assets/cards/expertise-software-engineering.svg"
        alt="Software Engineering — Desenvolvimento back-end, arquitetura de software, APIs, modelagem de dados e segurança de aplicações."
        width="48%"/>
-  <img src="/assets/expertise/systems-analysis.svg"
+  <img src="/assets/cards/expertise-systems-analysis.svg"
        alt="Systems Analysis — Análise de negócios, engenharia de requisitos, integrações entre sistemas e automação de processos."
        width="48%"/>
   <br/>
-  <img src="/assets/expertise/applied-ai.svg"
+  <img src="/assets/cards/expertise-applied-ai.svg"
        alt="Applied AI — Agentes inteligentes, automações com IA e integração de soluções baseadas em inteligência artificial."
        width="48%"/>
-  <img src="/assets/expertise/data-infrastructure.svg"
+  <img src="/assets/cards/expertise-data-infrastructure.svg"
        alt="Data & Infrastructure — Bancos de dados relacionais, persistência, containers e infraestrutura de aplicações."
        width="48%"/>
 </p>
@@ -68,16 +72,20 @@
 <!-- MY STACK                                   -->
 <!-- ========================================== -->
 
-<h2>
-  <img src="/assets/headings/my-stack.svg" alt="My Stack ~" width="100%"/>
-</h2>
+<p>
+  <img src="/assets/cards/heading-my-stack.svg"
+       alt="My Stack ~"
+       width="100%"/>
+</p>
 
 
 <!-- FRONT-END & MOBILE -->
 
-<h3>
-  <img src="/assets/headings/sub-frontend-mobile.svg" alt="Front-end & Mobile" width="450"/>
-</h3>
+<p>
+  <img src="/assets/cards/sub-frontend-mobile.svg"
+       alt="Front-end & Mobile"
+       width="450"/>
+</p>
 
 <p align="left">
   <img src="/assets/cards/html5.svg" alt="HTML5" width="84"/>
@@ -89,9 +97,11 @@
 
 <!-- PROGRAMMING LANGUAGES & BACK-END -->
 
-<h3>
-  <img src="/assets/headings/sub-backend.svg" alt="Programming Languages & Back-end" width="450"/>
-</h3>
+<p>
+  <img src="/assets/cards/sub-backend.svg"
+       alt="Programming Languages & Back-end"
+       width="450"/>
+</p>
 
 <p align="left">
   <img src="/assets/cards/kotlin.svg" alt="Kotlin" width="84"/>
@@ -108,9 +118,11 @@
 
 <!-- DATABASES & ORM -->
 
-<h3>
-  <img src="/assets/headings/sub-databases.svg" alt="Databases & ORM" width="450"/>
-</h3>
+<p>
+  <img src="/assets/cards/sub-databases.svg"
+       alt="Databases & ORM"
+       width="450"/>
+</p>
 
 <p align="left">
   <img src="/assets/cards/mysql.svg" alt="MySQL" width="84"/>
@@ -123,9 +135,11 @@
 
 <!-- AUTOMATION & ARTIFICIAL INTELLIGENCE -->
 
-<h3>
-  <img src="/assets/headings/sub-automation-ai.svg" alt="Automation & Artificial Intelligence" width="450"/>
-</h3>
+<p>
+  <img src="/assets/cards/sub-automation-ai.svg"
+       alt="Automation & Artificial Intelligence"
+       width="450"/>
+</p>
 
 <p align="left">
   <img src="/assets/cards/n8n.svg" alt="n8n" width="84"/>
@@ -135,9 +149,11 @@
 
 <!-- TOOLS & INFRASTRUCTURE -->
 
-<h3>
-  <img src="/assets/headings/sub-tools-infrastructure.svg" alt="Tools & Infrastructure" width="450"/>
-</h3>
+<p>
+  <img src="/assets/cards/sub-tools-infrastructure.svg"
+       alt="Tools & Infrastructure"
+       width="450"/>
+</p>
 
 <p align="left">
   <img src="/assets/cards/docker.svg" alt="Docker" width="84"/>
@@ -152,9 +168,11 @@
 <!-- FEATURED PROJECTS                          -->
 <!-- ========================================== -->
 
-<h2>
-  <img src="/assets/headings/featured-projects.svg" alt="Featured Projects ~" width="100%"/>
-</h2>
+<p>
+  <img src="/assets/cards/heading-featured-projects.svg"
+       alt="Featured Projects ~"
+       width="100%"/>
+</p>
 
 <p>
   Uma seleção de projetos que representam meus estudos, experiências e aplicações práticas de tecnologia.
@@ -171,9 +189,11 @@
 <!-- BEYOND THE CODE                            -->
 <!-- ========================================== -->
 
-<h2>
-  <img src="/assets/headings/beyond-the-code.svg" alt="Beyond the Code ~" width="100%"/>
-</h2>
+<p>
+  <img src="/assets/cards/heading-beyond-the-code.svg"
+       alt="Beyond the Code ~"
+       width="100%"/>
+</p>
 
 <h3>E aí 🖖</h3>
 
@@ -204,7 +224,9 @@
 <br/>
 
 <p align="center">
-  <img src="/assets/beyafunction.png" alt="Coding & Selfcare" width="310"/>
+  <img src="/assets/beyafunction.png"
+       alt="Coding & Selfcare"
+       width="310"/>
 </p>
 
 <br/>
@@ -214,9 +236,11 @@
 <!-- GITHUB STATS                               -->
 <!-- ========================================== -->
 
-<h2>
-  <img src="/assets/headings/github-stats.svg" alt="GitHub Stats" width="100%"/>
-</h2>
+<p>
+  <img src="/assets/cards/heading-github-stats.svg"
+       alt="GitHub Stats"
+       width="100%"/>
+</p>
 
 <div align="center" style="display: flex; flex-direction: column; align-items: center;">
   <img src="https://github-readme-stats.vercel.app/api?username=Beyaexe&show_icons=true&theme=radical" alt="GitHub Stats" style="max-width: 600px;" />
@@ -231,9 +255,11 @@
 <!-- CONNECT WITH ME                            -->
 <!-- ========================================== -->
 
-<h2>
-  <img src="/assets/headings/connect-with-me.svg" alt="Connect with me ~" width="100%"/>
-</h2>
+<p>
+  <img src="/assets/cards/heading-connect-with-me.svg"
+       alt="Connect with me ~"
+       width="100%"/>
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jonatas-bahia/"><img src="https://img.shields.io/badge/LinkedIn-211B24?style=for-the-badge&logo=linkedin&logoColor=D98BAF" alt="LinkedIn"/></a>
