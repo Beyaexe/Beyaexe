@@ -4,6 +4,8 @@
      height="84"
      viewBox="0 0 84 84">
 
+  <title>HTML5</title>
+
   <defs>
 
     <linearGradient id="accent"
@@ -22,8 +24,11 @@
                     x1="0%" y1="0%"
                     x2="100%" y2="100%">
 
-      <stop offset="0%" stop-color="#202128"/>
-      <stop offset="100%" stop-color="#18191F"/>
+      <stop offset="0%"
+            stop-color="#202128"/>
+
+      <stop offset="100%"
+            stop-color="#18191F"/>
 
     </linearGradient>
 

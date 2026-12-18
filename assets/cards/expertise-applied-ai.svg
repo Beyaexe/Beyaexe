@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="460"
+     height="150"
+     viewBox="0 0 460 150">
+
+  <title>Applied AI</title>
+  <desc>Agentes inteligentes, automações com IA e integração de soluções baseadas em inteligência artificial.</desc>
+
+  <defs>
+
+    <linearGradient id="expertise-accent"
+                    x1="0%" y1="0%"
+                    x2="0%" y2="100%">
+
+      <stop offset="0%"
+            stop-color="#F062C0"/>
+
+      <stop offset="45%"
+            stop-color="#873B55"/>
+
+      <stop offset="100%"
+            stop-color="#54263B"
+            stop-opacity="0"/>
+
+    </linearGradient>
+
+    <filter id="glow"
+            x="-100%" y="-100%"
+            width="300%" height="300%">
+
+      <feGaussianBlur stdDeviation="3"/>
+
+    </filter>
+
+  </defs>
+
+  <!-- Floating content: no background or enclosing borders -->
+
+  <!-- Ambient glow -->
+
+  <rect x="5"
+        y="13"
+        width="3"
+        height="105"
+        rx="1.5"
+        fill="#F062C0"
+        opacity="0.15"
+        filter="url(#glow)"/>
+
+  <!-- Vertical gradient accent -->
+
+  <rect x="5"
+        y="13"
+        width="3"
+        height="105"
+        rx="1.5"
+        fill="url(#expertise-accent)"/>
+
+  <!-- Expertise title -->
+
+  <text x="24"
+        y="32"
+        font-family="Segoe UI, Arial, sans-serif"
+        font-size="21"
+        font-weight="600"
+        fill="#D98BAF">Applied AI</text>
+
+  <!-- Expertise description -->
+
+  
+        <text x="24"
+              y="63"
+              font-family="Segoe UI, Arial, sans-serif"
+              font-size="16"
+              font-weight="400"
+              fill="#F1E8ED">Agentes inteligentes, automações com IA e</text>
+        
+        <text x="24"
+              y="86"
+              font-family="Segoe UI, Arial, sans-serif"
+              font-size="16"
+              font-weight="400"
+              fill="#F1E8ED">integração de soluções baseadas em</text>
+        
+        <text x="24"
+              y="109"
+              font-family="Segoe UI, Arial, sans-serif"
+              font-size="16"
+              font-weight="400"
+              fill="#F1E8ED">inteligência artificial.</text>
+        
+
+</svg>

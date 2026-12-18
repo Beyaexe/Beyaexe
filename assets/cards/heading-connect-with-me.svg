@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000"
+     height="58"
+     viewBox="0 0 1000 58">
+
+  <title>Connect with me ~</title>
+
+  <defs>
+
+    <linearGradient id="marker"
+                    x1="0%" y1="0%"
+                    x2="0%" y2="100%">
+
+      <stop offset="0%"
+            stop-color="#F062C0"/>
+
+      <stop offset="100%"
+            stop-color="#873B55"/>
+
+    </linearGradient>
+
+    <linearGradient id="divider"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="0%">
+
+      <stop offset="0%"
+            stop-color="#F062C0"
+            stop-opacity="0.9"/>
+
+      <stop offset="28%"
+            stop-color="#873B55"
+            stop-opacity="0.8"/>
+
+      <stop offset="70%"
+            stop-color="#54263B"
+            stop-opacity="0.4"/>
+
+      <stop offset="100%"
+            stop-color="#54263B"
+            stop-opacity="0"/>
+
+    </linearGradient>
+
+    <filter id="glow"
+            x="-100%" y="-100%"
+            width="300%" height="300%">
+
+      <feGaussianBlur stdDeviation="3"/>
+
+    </filter>
+
+  </defs>
+
+  <!-- Ambient neon glow -->
+
+  <rect x="4" y="10"
+        width="4" height="27"
+        rx="2"
+        fill="#F062C0"
+        opacity="0.35"
+        filter="url(#glow)"/>
+
+  <!-- Vertical accent -->
+
+  <rect x="4" y="10"
+        width="4" height="27"
+        rx="2"
+        fill="url(#marker)"/>
+
+  <!-- Heading -->
+
+  <text x="20" y="31"
+        font-family="Segoe UI, Arial, sans-serif"
+        font-size="24"
+        font-weight="600"
+        fill="#F1E8ED">Connect with me<tspan fill="#F062C0"> ~</tspan></text>
+
+  <!-- Gradient divider -->
+
+  <rect x="4" y="47"
+        width="992" height="1.5"
+        rx="0.75"
+        fill="url(#divider)"/>
+
+</svg>
