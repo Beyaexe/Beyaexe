@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="84"
+     height="84"
+     viewBox="0 0 84 84">
+
+  <defs>
+
+    <linearGradient id="accent"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="100%">
+
+      <stop offset="0%"
+            stop-color="#C94BA8"/>
+
+      <stop offset="100%"
+            stop-color="#6942B5"/>
+
+    </linearGradient>
+
+    <linearGradient id="carbon"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="100%">
+
+      <stop offset="0%" stop-color="#202128"/>
+      <stop offset="100%" stop-color="#18191F"/>
+
+    </linearGradient>
+
+  </defs>
+
+  <!-- Carbon background -->
+
+  <rect x="2" y="2"
+        width="80" height="80"
+        rx="9"
+        fill="url(#carbon)"
+        stroke="#34313E"
+        stroke-width="1.2"/>
+
+  <!-- Subtle neon border -->
+
+  <rect x="2" y="2"
+        width="80" height="80"
+        rx="9"
+        fill="none"
+        stroke="url(#accent)"
+        stroke-opacity="0.28"
+        stroke-width="1"/>
+
+  <!-- Technology icon -->
+
+  <image x="23" y="12"
+         width="38" height="38"
+         preserveAspectRatio="xMidYMid meet"
+         xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABUAAAAVCAYAAACpF6WWAAACEElEQVR4nK2Uv2tTURTHP+fe+959YIcOGSw4OChkKGKg4qKTDmkb6eDi4KAg1MFBtw6KFQsiCFZoIEXBTRQEWww1/voL7CDYoqObjgWX2NR7HJq0L4/8aKwH7nAe537u9/x6kLHTpbB6thRWs98HMUk7p0o6HKE/vEIiMrJUlY1/gZq0Y9E5pyQOEqNhbl9KT57TnEPveeWKV/AoHohhwYu59WRAxVIohU8xjHpIvELCLnT7AeoeXZtfcSf2CjUWxAFOwQEWxab85pGelCx0tWrGImQkFsoOpfWABQyUrQkjD1bc2CDQNgXnJ/9UIpj2CjGUH6/Ya9kL5QkdsmHrl0fuX665mY5K004kZsYpdQd1a8zNjhd0K79dEh3tprQN+rwqGw7WHaxXunTcKheadT7zqtgY7hQzUAMq440jTvniIUkUYsLi1Ft/tafSXlYubh0U5bWDpNVIh0x/KG5eH1jpwwkdEg0XYw13PeR257c5y4BHlg4YvXPsTfy5J3R2snE8CvLUQ96rJjuALFBbYCWBnx550TV9AziInGp6CdrPzoJsx1hFLLi+6ZcndMiHcCkm3PZKrqNKkeVEdfbouz7pZ+3Z+OYhH+S9R/NpYGy4UajF8+nYgUZqufj7sFf52vr5xKKLY/sZKYCpmv8eCY+ataxbMf3XdC/mkJcOsMLHQi3a+C/QGLfmgAj91i3mL/cGpILAcUBgAAAAAElFTkSuQmCC"/>
+
+  <!-- Technology name -->
+
+  <text x="42" y="68"
+        fill="#E6EDF3"
+        font-family="Segoe UI, Arial, sans-serif"
+        font-size="9"
+        font-weight="500"
+        text-anchor="middle">
+
+    
+          <tspan x="42" y="63">Artificial</tspan>
+          <tspan x="42" y="74">Intelligence</tspan>
+        
+
+  </text>
+
+</svg>
