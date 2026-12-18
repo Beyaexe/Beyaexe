@@ -1,98 +1,255 @@
+<!-- ========================================== -->
+<!-- BEYAEXE — COZY RETRO DARK                   -->
+<!-- ========================================== -->
+
+
+<!-- WELCOME BANNER -->
+
 <p align="center">
-  <img src="/assets/WelcomeProfile.gif" alt="Custom Banner" style="width: 100%; max-width: 900px;" />
+  <img src="/assets/WelcomeProfile.gif" alt="Custom Banner" width="900"/>
 </p>
 
 <p align="center">
-  <b>Analista de Sistemas | Desenvolvedor de Software</b><br>
+  <b>Analista de Sistemas | Desenvolvedor de Software</b>
+  <br/>
   O que fazemos em vida, ecoa pela eternidade.
 </p>
+
 <br/>
 
 
-<h2>Get to know me ~</h2>
+<!-- ========================================== -->
+<!-- GET TO KNOW ME                             -->
+<!-- ========================================== -->
+
+<h2>
+  <img src="/assets/headings/get-to-know-me.svg" alt="Get to know me ~" width="100%"/>
+</h2>
 
 <p>
   Analista de Sistemas com experiência em engenharia de software, desenvolvimento back-end e análise de negócios. Atuo na compreensão de necessidades, definição de soluções técnicas e construção de sistemas, integrações e automações.
-  <br/><br/>
+</p>
+
+<p>
   Tenho experiência com arquiteturas de software, APIs, bancos de dados, controle de acesso, aplicações multi-tenant e soluções de Inteligência Artificial.
-  <br/><br/>
-  Além da tecnologia, o meu gosto pessoal se estende por jogos, estudos, música, cinema, animações e esportes.
 </p>
 
 <br/>
-<div align="start" style="display:flex;">
-  <a href="https://www.instagram.com/beya.exe/" target="_blank"><img src="/assets/instagram.png" alt="Instagram" width="40"/></a>
-  <a href="https://www.linkedin.com/in/jonatas-bahia/" target="_blank"><img src="/assets/icon-linkedin.png" alt="LinkedIn" width="40"/></a>
-</div>
 
 
-<h2>Core Expertise ~</h2>
+<!-- ========================================== -->
+<!-- CORE EXPERTISE                             -->
+<!-- ========================================== -->
 
-<table>   <tr>     <td width="50%">       <h3>Software Engineering</h3>       Desenvolvimento back-end, arquitetura de software, APIs, modelagem de dados e segurança de aplicações.     </td>     <td width="50%">       <h3>Systems Analysis</h3>       Análise de negócios, engenharia de requisitos, integrações entre sistemas e automação de processos.     </td>   </tr>   <tr>     <td width="50%">       <h3>Applied AI</h3>       Agentes inteligentes, automações com IA e integração de soluções baseadas em inteligência artificial.     </td>     <td width="50%">       <h3>Data & Infrastructure</h3>       Bancos de dados relacionais, persistência, containers e infraestrutura de aplicações.     </td>   </tr> </table>
+<h2>
+  <img src="/assets/headings/core-expertise.svg" alt="Core Expertise ~" width="100%"/>
+</h2>
 
-<h2>My Stack ~</h2>
+<p align="left">
+  <img src="/assets/expertise/software-engineering.svg"
+       alt="Software Engineering — Desenvolvimento back-end, arquitetura de software, APIs, modelagem de dados e segurança de aplicações."
+       width="48%"/>
+  <img src="/assets/expertise/systems-analysis.svg"
+       alt="Systems Analysis — Análise de negócios, engenharia de requisitos, integrações entre sistemas e automação de processos."
+       width="48%"/>
+  <br/>
+  <img src="/assets/expertise/applied-ai.svg"
+       alt="Applied AI — Agentes inteligentes, automações com IA e integração de soluções baseadas em inteligência artificial."
+       width="48%"/>
+  <img src="/assets/expertise/data-infrastructure.svg"
+       alt="Data & Infrastructure — Bancos de dados relacionais, persistência, containers e infraestrutura de aplicações."
+       width="48%"/>
+</p>
 
-<div>
+<br/>
 
-  <h3>Front-end & Mobile</h3>
-  <div align="start">
-    <img src="/assets/icon-html5.png" alt="HTML5" width="38" />
-    <img src="/assets/icon-css3.png" alt="CSS3" width="38" />
-    <img src="/assets/icon-bootstrap.png" alt="Bootstrap" width="38" />
-    <img src="/assets/icon-jetpackcompose.png" alt="Jetpack Compose" width="38" />
-  </div>
 
-  <h3>Programming Languages & Back-end</h3>
-  <div align="start">
-    <img src="/assets/icon-kotlin.png" alt="Kotlin" width="46" />
-    <img src="/assets/icon-java.png" alt="Java" width="38" />
-    <img src="/assets/icon-c.png" alt="C" width="38" />
-    <img src="/assets/icon-javascript.png" alt="JavaScript" width="38" />
-    <img src="/assets/icon-typescript.png" alt="TypeScript" width="42" />
-    <img src="/assets/icon-net.png" alt=".NET Framework" width="50" />
-    <img src="/assets/icon-nodejs.png" alt="Node.js" width="42" />
-    <img src="/assets/icon-nestjs.png" alt="NestJS" width="42" />
-    <img src="/assets/icon-bun.png" alt="Bun" width="42" />
-  </div>
+<!-- ========================================== -->
+<!-- MY STACK                                   -->
+<!-- ========================================== -->
 
-  <h3>Databases & ORM</h3>
-  <div align="start">
-    <img src="/assets/icon-mysql.png" alt="MySQL" width="42" />
-    <img src="/assets/icon-firebasedb.png" alt="Firebase" width="38" />
-    <img src="/assets/icon-typeorm.png" alt="TypeORM" width="42" />
-    <img src="/assets/icon-redis.png" alt="Redis" width="42" />
-    <img src="https://raw.githubusercontent.com/Beyaexe/Beyaexe/main/assets/icon-supabase.png" alt="Supabase" width="42" />
-  </div>
+<h2>
+  <img src="/assets/headings/my-stack.svg" alt="My Stack ~" width="100%"/>
+</h2>
 
-  <h3>Automation & Artificial Intelligence</h3>
-  <div align="start">
-    <img src="/assets/icon-n8n.png" alt="n8n" width="42" />
-    <img src="/assets/icon-ai.png" alt="Artificial Intelligence" width="42" />
-  </div>
 
-  <h3>Tools & Infrastructure</h3>
-  <div align="start">
-    <img src="/assets/icon-docker.png" alt="Docker" width="42" />
-    <img src="/assets/icon-git.png" alt="Git" width="42" />
-    <img src="/assets/icon-github.png" alt="GitHub" width="42" />
-  </div>
+<!-- FRONT-END & MOBILE -->
 
-  <div>
-    <img src="/assets/beyafunction.png" alt="Coding" width="310px" />
-  </div>
+<h3>
+  <img src="/assets/headings/sub-frontend-mobile.svg" alt="Front-end & Mobile" width="450"/>
+</h3>
 
-</div>
+<p align="left">
+  <img src="/assets/cards/html5.svg" alt="HTML5" width="84"/>
+  <img src="/assets/cards/css3.svg" alt="CSS3" width="84"/>
+  <img src="/assets/cards/bootstrap.svg" alt="Bootstrap" width="84"/>
+  <img src="/assets/cards/jetpackcompose.svg" alt="Jetpack Compose" width="84"/>
+</p>
 
-<h2>GitHub Stats</h2>
+
+<!-- PROGRAMMING LANGUAGES & BACK-END -->
+
+<h3>
+  <img src="/assets/headings/sub-backend.svg" alt="Programming Languages & Back-end" width="450"/>
+</h3>
+
+<p align="left">
+  <img src="/assets/cards/kotlin.svg" alt="Kotlin" width="84"/>
+  <img src="/assets/cards/java.svg" alt="Java" width="84"/>
+  <img src="/assets/cards/c.svg" alt="C" width="84"/>
+  <img src="/assets/cards/javascript.svg" alt="JavaScript" width="84"/>
+  <img src="/assets/cards/typescript.svg" alt="TypeScript" width="84"/>
+  <img src="/assets/cards/dotnet.svg" alt=".NET Framework" width="84"/>
+  <img src="/assets/cards/nodejs.svg" alt="Node.js" width="84"/>
+  <img src="/assets/cards/nestjs.svg" alt="NestJS" width="84"/>
+  <img src="/assets/cards/bun.svg" alt="Bun" width="84"/>
+</p>
+
+
+<!-- DATABASES & ORM -->
+
+<h3>
+  <img src="/assets/headings/sub-databases.svg" alt="Databases & ORM" width="450"/>
+</h3>
+
+<p align="left">
+  <img src="/assets/cards/mysql.svg" alt="MySQL" width="84"/>
+  <img src="/assets/cards/firebase.svg" alt="Firebase" width="84"/>
+  <img src="/assets/cards/typeorm.svg" alt="TypeORM" width="84"/>
+  <img src="/assets/cards/redis.svg" alt="Redis" width="84"/>
+  <img src="/assets/cards/supabase.svg" alt="Supabase" width="84"/>
+</p>
+
+
+<!-- AUTOMATION & ARTIFICIAL INTELLIGENCE -->
+
+<h3>
+  <img src="/assets/headings/sub-automation-ai.svg" alt="Automation & Artificial Intelligence" width="450"/>
+</h3>
+
+<p align="left">
+  <img src="/assets/cards/n8n.svg" alt="n8n" width="84"/>
+  <img src="/assets/cards/ai.svg" alt="Artificial Intelligence" width="84"/>
+</p>
+
+
+<!-- TOOLS & INFRASTRUCTURE -->
+
+<h3>
+  <img src="/assets/headings/sub-tools-infrastructure.svg" alt="Tools & Infrastructure" width="450"/>
+</h3>
+
+<p align="left">
+  <img src="/assets/cards/docker.svg" alt="Docker" width="84"/>
+  <img src="/assets/cards/git.svg" alt="Git" width="84"/>
+  <img src="/assets/cards/github.svg" alt="GitHub" width="84"/>
+</p>
+
+<br/>
+
+
+<!-- ========================================== -->
+<!-- FEATURED PROJECTS                          -->
+<!-- ========================================== -->
+
+<h2>
+  <img src="/assets/headings/featured-projects.svg" alt="Featured Projects ~" width="100%"/>
+</h2>
+
+<p>
+  Uma seleção de projetos que representam meus estudos, experiências e aplicações práticas de tecnologia.
+</p>
+
+<p>
+  <a href="https://github.com/Beyaexe?tab=repositories"><img src="https://img.shields.io/badge/Explore_my_repositories-211B24?style=for-the-badge&logo=github&logoColor=D98BAF" alt="Explore my repositories"/></a>
+</p>
+
+<br/>
+
+
+<!-- ========================================== -->
+<!-- BEYOND THE CODE                            -->
+<!-- ========================================== -->
+
+<h2>
+  <img src="/assets/headings/beyond-the-code.svg" alt="Beyond the Code ~" width="100%"/>
+</h2>
+
+<h3>E aí 🖖</h3>
+
+<p>
+  Jonatas. Sou Jonatas desde que nasci, acredito eu.
+</p>
+
+<p>
+  Bom em diversas coisas distintas mas excepcional aparentemente em nenhuma. Gosto de jogos, estudos, cinema, esportes e, como já se pode notar, escritas. Durante os anos estudei e me formei em áreas correlatas à tecnologia por mandar bem com computadores e gostar de resolver problemas, mas não necessariamente é o que eu amo.
+</p>
+
+<p>
+  Tenho 25 anos e uma quantidade considerável de interesses. Gosto de coisas geek, animes, filmes e tudo aquilo que tenha uma boa história por trás. Também gosto de esportes e, modéstia à parte, sou um ótimo centroavante. Me agrada criar coisas, sejam histórias, pequenos projetos ou experiências com jogos e modelagem 3D. Acho interessante poder transitar entre interesses tão diferentes e, de vez em quando, transformar alguma curiosidade em algo concreto.
+</p>
+
+<p>
+  Nas horas vagas e quando não cedo à preguiça, toco alguma coisa no violão ou na guitarra, além de aprender japonês, o que tem sido uma aventura à parte.
+</p>
+
+<p>
+  Não sou exatamente uma pessoa de muitos planos definidos, apenas um grande número de desejos ainda não concebidos. Mas, gosto de aprender coisas novas e experimentar um pouco de tudo. Às vezes penso demais, questiono demais e confio de menos, principalmente quando outras pessoas estão envolvidas.
+</p>
+
+<p>
+  No geral, sou alguém que ainda está descobrindo muita coisa sobre si mesmo. Acho que isso faz parte da vida, afinal, seria um tanto entediante já ter todas as respostas aos 25 anos, não?
+</p>
+
+<br/>
+
+<p align="center">
+  <img src="/assets/beyafunction.png" alt="Coding & Selfcare" width="310"/>
+</p>
+
+<br/>
+
+
+<!-- ========================================== -->
+<!-- GITHUB STATS                               -->
+<!-- ========================================== -->
+
+<h2>
+  <img src="/assets/headings/github-stats.svg" alt="GitHub Stats" width="100%"/>
+</h2>
+
 <div align="center" style="display: flex; flex-direction: column; align-items: center;">
   <img src="https://github-readme-stats.vercel.app/api?username=Beyaexe&show_icons=true&theme=radical" alt="GitHub Stats" style="max-width: 600px;" />
   <br>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Beyaexe&layout=compact&theme=radical" alt="Top Languages" style="max-width: 400px;" />
 </div>
 
+<br/>
+
+
+<!-- ========================================== -->
+<!-- CONNECT WITH ME                            -->
+<!-- ========================================== -->
+
+<h2>
+  <img src="/assets/headings/connect-with-me.svg" alt="Connect with me ~" width="100%"/>
+</h2>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/jonatas-bahia/"><img src="https://img.shields.io/badge/LinkedIn-211B24?style=for-the-badge&logo=linkedin&logoColor=D98BAF" alt="LinkedIn"/></a>
+  &nbsp;
+  <a href="https://www.instagram.com/beya.exe/"><img src="https://img.shields.io/badge/Instagram-211B24?style=for-the-badge&logo=instagram&logoColor=D98BAF" alt="Instagram"/></a>
+</p>
+
+<br/>
+
+
+<!-- ========================================== -->
+<!-- CONTRIBUTION ANIMATION                     -->
+<!-- ========================================== -->
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Beyaexe/Beyaexe/output/github-contribution-grid-snake-dark.svg"> 
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Beyaexe/Beyaexe/output/github-contribution-grid-snake.svg"> 
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Beyaexe/Beyaexe/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Beyaexe/Beyaexe/output/github-contribution-grid-snake.svg">
   <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Beyaexe/Beyaexe/output/github-contribution-grid-snake.svg">
 </picture>
-
