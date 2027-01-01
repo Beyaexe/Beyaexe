@@ -232,6 +232,7 @@
 <br/>
 
 
+
 <!-- ========================================== -->
 <!-- GITHUB STATS                               -->
 <!-- ========================================== -->
@@ -242,11 +243,15 @@
        width="100%"/>
 </p>
 
-<div align="center" style="display: flex; flex-direction: column; align-items: center;">
-  <img src="https://github-readme-stats.vercel.app/api?username=Beyaexe&show_icons=true&theme=radical" alt="GitHub Stats" style="max-width: 600px;" />
-  <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Beyaexe&layout=compact&theme=radical" alt="Top Languages" style="max-width: 400px;" />
-</div>
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=Beyaexe&show_icons=true&theme=radical"
+       alt="GitHub Stats"
+       width="450"/>
+  <br/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Beyaexe&layout=compact&theme=radical"
+       alt="Top Languages"
+       width="350"/>
+</p>
 
 <br/>
 
